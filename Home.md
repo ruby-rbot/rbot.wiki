@@ -1,12 +1,12 @@
 Welcome to the rbot wiki, here you will find end-user and developer documentation for [rbot](http://ruby-rbot.org/)!
 
-Rbot is a [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) [Bot](http://en.wikipedia.org/wiki/IRC_bot) written in [ruby](https://www.ruby-lang.org/en/), to get an idea of what rbot is capable of see a [list of features](Features) or an [example session](ExampleSession).
+Rbot is a [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) [Bot](http://en.wikipedia.org/wiki/IRC_bot) written in [ruby](https://www.ruby-lang.org/en/), to get an idea of what rbot is capable of see a [list of features](Features) or an [example session](ExampleSession). Rbot is [dual licensed](https://github.com/ruby-rbot/rbot/blob/master/COPYING) MIT+acknolwedgement or GPLv2.
 
 ## Getting Rbot
 
-Right now the best way to get the latest rbot is through [git](http://git-scm.com/), checkout the [ruby-rbot/rbot](https://github.com/ruby-rbot/) (master) repository on github. Using git you can download this repository locally and easily keep it up-to-date.
+Right now there is no current release of rbot so the best way to get it is through [git](http://git-scm.com/), checkout the [ruby-rbot/rbot](https://github.com/ruby-rbot/) (master) repository on github. Using git you can download this repository locally and easily keep it up-to-date.
 
-The current development version is pretty stable, solves lots of issues which are present in 0.9.10 and 0.9.15, also providing lots of new exciting features. Download a copy of the repository with
+The current development version is pretty stable, solves lots of issues which are present in the last releases 0.9.15 and 0.9.10, also providing lots of new exciting features. Download a copy of the repository with
 
 ```sh
 git clone git://github.com/ruby-rbot/rbot.git
@@ -20,3 +20,30 @@ git pull
 ```
 
 from the rbot directory.
+
+If you are for some reason unable to use git directly you can also [download a snapshot](https://github.com/ruby-rbot/rbot/archive/master.zip) of the repository as a zip archive.
+
+## Help Using Rbot
+
+* The Detailed [Install Guide](InstallGuide), helps with getting the bot up and running.
+* The [Migration Guide](MigrationGuide), read if you are upgrading from an earlier version.
+* [Using Rbot](UsingRbot), a general introduction to using Rbot.
+* Help using the [configuration system](UsingConfig).
+* [Documentation](Permissions) of rbots authentication and permission system.
+* Help with specific plugins: [Reaction](Plugin/Reaction), [Quiz](Plugin/Quiz), [RSS](Plugin/RSS), ...
+
+## (Plugin) Development
+
+Here you'll find technical help for rbot and plugin development:
+
+* The [API Documentation](http://ruby-rbot.org/rdoc/)
+* [Using GIT](Develop:UsingGit)
+* [Guidelines](Develop:Guidelines)
+* Introduction to [Plugin Development](Develop:PluginDev)
+* The Integrated [Web Service](Develop:WebService)
+
+## Support
+
+* IRC: If you want to get in touch with other rbot users or developers join #rbot on chat.freenode.net
+* [User Group](http://groups.google.com/group/rbot): To subscribe sent a mail to `rbot+subscribe@googlegroups.com`, unsubscribe with `rbot+unsubscribe@googlegroups.com`.
+* Report bugs using the [Issue Tracker](https://github.com/ruby-rbot/rbot/issues) at github
