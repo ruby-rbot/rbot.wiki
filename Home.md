@@ -1,4 +1,4 @@
-Welcome to the [rbot](http://ruby-rbot.org/) wiki, here you will find end-user and developer documentation. Rbot is a [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) [Bot](http://en.wikipedia.org/wiki/IRC_bot) written in [ruby](https://www.ruby-lang.org/en/), to get an idea of what rbot is capable of see a [list of features](Features) or an [example session](ExampleSession). Rbot is [dual licensed](https://github.com/ruby-rbot/rbot/blob/master/COPYING) MIT+acknolwedgement or GPLv2.
+Welcome to the [rbot](http://ruby-rbot.org/) wiki, here you will find end user and developer documentation. Rbot is a [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) [Bot](http://en.wikipedia.org/wiki/IRC_bot) written in [ruby](https://www.ruby-lang.org/en/), to get an idea of what rbot is capable of see a [list of features](Features) or an [example session](ExampleSession). Rbot is [dual licensed](https://github.com/ruby-rbot/rbot/blob/master/COPYING) MIT+acknolwedgement or GPLv2.
 
 ## Getting Rbot
 
@@ -42,6 +42,6 @@ Here you'll find technical help for rbot and plugin development:
 
 ## Support
 
-* IRC: If you want to get in touch with other rbot users or developers join #rbot on chat.freenode.net
+* IRC: If you want to get in touch with other rbot users or developers join #rbot on chat.freenode.net ([webchat](https://webchat.freenode.net/?channels=rbot)).
 * [User Group](http://groups.google.com/group/rbot): To subscribe sent a mail to `rbot+subscribe@googlegroups.com`, unsubscribe with `rbot+unsubscribe@googlegroups.com`.
-* Report bugs using the [Issue Tracker](https://github.com/ruby-rbot/rbot/issues) at github
+* Report bugs using the [Issue Tracker](https://github.com/ruby-rbot/rbot/issues) at github.
