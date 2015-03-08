@@ -30,17 +30,17 @@ If you are for some reason unable to use git directly you can also [download a s
 * [Using Rbot](UsingRbot), a general introduction to using Rbot.
 * Help using the [configuration system](UsingConfig).
 * [Documentation](Permissions) of rbots authentication and permission system.
-* Help with specific plugins: [Reaction](Plugin/Reaction), [Quiz](Plugin/Quiz), [RSS](Plugin/RSS), ...
+* Help with specific plugins: [Reaction](Plugin Reaction), [Quiz](Plugin Quiz), [RSS](Plugin RSS), ...
 
 ## (Plugin) Development
 
 Here you'll find technical help for rbot and plugin development:
 
 * The [API Documentation](http://ruby-rbot.org/rdoc/)
-* [Using GIT](Develop:UsingGit)
-* [Guidelines](Develop:Guidelines)
-* Introduction to [Plugin Development](Develop:PluginDev)
-* The Integrated [Web Service](Develop:WebService)
+* [Using GIT](Develop UsingGit)
+* [Guidelines](Develop Guidelines)
+* Introduction to [Plugin Development](Develop PluginDev)
+* The Integrated [Web Service](Develop WebService)
 
 ## Support
 
