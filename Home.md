@@ -30,7 +30,7 @@ If you are for some reason unable to use git directly you can also [download a s
 * [Documentation](Permissions) of rbots authentication and permission system.
 * Help with specific plugins: [Reaction](Plugin Reaction), [Quiz](Plugin Quiz), [RSS](Plugin RSS), ...
 
-## (Plugin) Development
+## Development
 
 Here you'll find technical help for rbot and plugin development:
 
