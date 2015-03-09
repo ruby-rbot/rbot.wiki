@@ -29,7 +29,7 @@ sudo gem install tokyocabinet
 To install it system wide:
 
 ```
-# the nokogiri dependency (automatically installed by gem) might require additional headers:
+# the nokogiri dependency (automatically installed by gem) might [require](http://www.nokogiri.org/tutorials/installing_nokogiri.html) additional headers:
 sudo apt-get install libxml2-dev libxslt1-dev
 sudo gem install mechanize
 ```
