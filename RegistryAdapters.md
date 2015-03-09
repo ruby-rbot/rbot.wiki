@@ -79,11 +79,13 @@ There several solutions for rbot:
 
 * rbotdb: You can use the rbotdb migration script to first backup the databases, then restore it again. This will have the same effect as optimizing:
 
-    % cd ~/rbot
-    % ruby bin/rbotdb backup -t tc
-    [...]
-    Written registry to ./backup_2014-03-05_134335.rbot
-    % rm -R ~/.rbot/registry_tc # better: move it to some safe place
-    % ruby bin/rbotdb restore -t tc -f backup_2014-03-05_134335.rbot
-    [...]
-    Restore successful!
+```
+% cd ~/rbot
+% ruby bin/rbotdb backup -t tc
+[...]
+Written registry to ./backup_2014-03-05_134335.rbot
+% rm -R ~/.rbot/registry_tc # better: move it to some safe place
+% ruby bin/rbotdb restore -t tc -f backup_2014-03-05_134335.rbot
+[...]
+Restore successful!
+```
