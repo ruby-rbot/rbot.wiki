@@ -2,7 +2,7 @@ Welcome to the [rbot](http://ruby-rbot.org/) wiki, here you will find end user a
 
 ## Getting Rbot
 
-Right now there is no current release of rbot so the best way to get it is through [git](http://git-scm.com/), checkout the [ruby-rbot/rbot](https://github.com/ruby-rbot/) (master) repository on github. Using git you can download this repository locally and easily keep it up-to-date.
+Right now there is no current release of rbot so the best way to get it is through [git](http://git-scm.com/), checkout the [ruby-rbot/rbot](https://github.com/ruby-rbot/rbot) (master) repository on github. Using git you can download this repository locally and easily keep it up-to-date.
 
 The current development version is pretty stable, solves lots of issues which are present in the last releases 0.9.15 and 0.9.10, also providing lots of new exciting features. Download a copy of the repository with
 
