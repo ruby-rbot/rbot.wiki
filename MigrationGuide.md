@@ -54,4 +54,4 @@ If there is no `core.db` present, just add it to the end of the file.
 
 * Run Rbot as usual using `cd ~/rbot_new; ruby launch_here.rb`
 
-Consult [[registry|Registry]] for a more detailed explanation of rbots database adapters.
+Consult [[this page|RegistryAdapters]] for a more detailed explanation of rbots database adapters.
