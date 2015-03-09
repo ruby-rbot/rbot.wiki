@@ -1,13 +1,13 @@
-With the adoption of my fork 4poc/rbot a few noteworthy things have changed:
+With the adoption of my fork [4poc/rbot](https://github.com/4poc/rbot) (fork branch) a few noteworthy things have changed:
 
 * Dropped support for ruby <= _1.8.3_, now requires at least ruby >= _1.9.3_.
 * Removes broken/outdated plugins.
 * Removes DRb remote interface (DRuby interface) due to security concerns.
 * Introduces a new [[web service|Develop:WebService]].
-* Registry: Dropped support for ruby-BDB (bdb is supported through DBM).
-* Registry: Refactored adapters and introduces DBM, daybreak and sqlite as alternatives.
-* Registry: New standalone backup/restore script for registry databases helps with migration and backups.
-* Registry: The registry folder now has a postfix based on the adapter used: `~/.rbot/registry_<FORMAT>`.
+* **Registry:** Dropped support for ruby-BDB (bdb is supported through DBM).
+* **Registry:** Refactored adapters and introduces DBM, daybreak and sqlite as alternatives.
+* **Registry:** New standalone backup/restore script for registry databases helps with migration and backups.
+* **Registry:** The registry folder now has a postfix based on the adapter used: `~/.rbot/registry_<FORMAT>`.
 
 ## Migration Guide
 
