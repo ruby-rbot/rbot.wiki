@@ -233,8 +233,8 @@ As an example, let's look at the Rss plugin, which makes available the following
 
 As the both author, I may want to group the commands this way:
 
-* rss::list: show, list, watched
-* rss::edit: add, delete, replace, watch, unwatch, rewatch
+* `rss::list:` show, list, watched
+* `rss::edit:` add, delete, replace, watch, unwatch, rewatch
 
 However, this means that if the bot owner wants to grant editing capabilities to someone, limited to the watch features, he would have to set:
 
@@ -247,14 +247,14 @@ user -> * -> rss::edit::rewatch : true
 
 which is a PITN. So we may want to split the commands the edit the list from the commands that edit the watches:
 
-* rss::list: show, list, watched
-* rss::editlist: add, delete, replace
-* rss::editwatch: watch, unwatch, rewatch
+* `rss::list:` show, list, watched
+* `rss::editlist:` add, delete, replace
+* `rss::editwatch:` watch, unwatch, rewatch
 
 However, this can still be improved, by grouping all editing commangs together, and still keeping the list editing and watch editing commands in separate groups:
 
-* rss::list: show, list, watched
-* rss::edit::list: add, delete, replace
+* `rss::list:` show, list, watched
+* `rss::edit::list:` add, delete, replace
 * `rss::edit::watch:` watch, unwatch, rewatch
 
 since this allows the bot owner to provide control as he wishes: he can enable/disable (as needed or wanted) rss as a whole with finer control on all editing actions by chaning the permissions for rss::edit, or just for rss::edit::watch or rss::edit::list.
