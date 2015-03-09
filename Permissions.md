@@ -255,7 +255,7 @@ However, this can still be improved, by grouping all editing commangs together, 
 
 * rss::list: show, list, watched
 * rss::edit::list: add, delete, replace
-* rss::edit::watch: watch, unwatch, rewatch
+* rss::edit:&#58;watch: watch, unwatch, rewatch
 
 since this allows the bot owner to provide control as he wishes: he can enable/disable (as needed or wanted) rss as a whole with finer control on all editing actions by chaning the permissions for rss::edit, or just for rss::edit::watch or rss::edit::list.
 
