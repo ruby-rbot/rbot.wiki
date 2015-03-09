@@ -39,6 +39,7 @@ Here you'll find technical help for rbot and plugin development:
 * [[Guidelines|Develop:Guidelines]]
 * Introduction to [[Plugin Development|Develop:PluginDev]]
 * Detailed documentation of the [[permission system|Permissions]]
+* [[Filters]] allows to declare data streams and filters to modify them in a modular way.
 * The Integrated [[Web Service|Develop:WebService]]
 
 ## Support
