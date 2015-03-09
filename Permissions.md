@@ -1,23 +1,23 @@
-Rbot features an extremly powerful and flexible authentication and permission system that allows users of the bot to easily setup very specific permissions for everything.
+Rbot features an extremely powerful and flexible authentication and permission system that allows users of the bot to easily setup very specific permissions for everything. What follows is a detailed description of said system for users and developers.
 
-In the new auth system, we have three objects: Commands, PermissionSets and BotUsers.
+In the new auth system, we have three objects: *Commands*, *PermissionSets* and *BotUsers*.
 
 * **Commands**
-  * Commands are defined in BotModules (which can be CoreModules such as Core, Auth, and Config, or Plugins such as Math, Rss or Quiz) with the map and register methods
-  * each Command has a path in the form foo::bar::baz::quuz::quark::donuts (ridiculously long example)
-  * the default path for Command doit defined in BotModule botmodule is botmodule::doit
-  * the default path for a Command is changed by the :auth_path keyword in the map method (see below)
+  * Commands are defined in BotModules (which can be CoreModules such as Core, Auth, and Config, or Plugins such as Math, Rss or Quiz) with the `map` and `register` methods
+  * each Command has a path in the form `foo::bar::baz::quuz::quark::donuts` (ridiculously long example)
+  * the default path for Command doit defined in BotModule botmodule is `botmodule::doit`
+  * the default path for a Command is changed by the `:auth_path` keyword in the map method (see below)
   * obviously, nothing prevents the method associated with the Command from checking against an arbitrary path
 * **PermissionSets**
   * PermissionSets are Hashes that associate a Command path to a boolean value (true or false)
   * PermissionSets need not specify a value for any possible Command path
   * the special Command path * means "any command"
 * **BotUsers**
-  * BotUsers are how the bot views Irc::Users wrt its Auth system
-  * each Irc::User has an associated BotUser, the default being DefaultBotUser; in the future, we may add other 'unlogged' users such as NickservBotUser (known to nickserv) or whatever
-  * a user can log in to the bot, in which case (s)he will be associated with the BotUser? (s)he logged in as; see the comments below for a discussion on the usage of hostmasks
-  * each BotUser has a permissions Hash whose keys are Channel names and whose values are PermissionSets; there are two special channel names, * to indicate any channel and ? to indicate private messages
-  * the only exception is the special BotOwner user (owner) which always returns true when asked for permissions (this could be obtained by associating the PermissionSet * => true to channel *, but we cut a corner and just redefined the underlying method): so whoever is logged in as BotOwner can do as he pleases.
+  * BotUsers are how the bot views `Irc::Users` wrt its Auth system
+  * each `Irc::User` has an associated BotUser, the default being DefaultBotUser; in the future, we may add other 'unlogged' users such as NickservBotUser (known to nickserv) or whatever
+  * a user can log in to the bot, in which case (s)he will be associated with the BotUser (s)he logged in as; see the comments below for a discussion on the usage of hostmasks
+  * each BotUser has a permissions Hash whose keys are Channel names and whose values are PermissionSets; there are two special channel names, `*` to indicate any channel and `?` to indicate private messages
+  * the only exception is the special BotOwner user (owner) which always returns true when asked for permissions (this could be obtained by associating the PermissionSet `* => true` to channel `*`, but we cut a corner and just redefined the underlying method): so whoever is logged in as BotOwner can do as (s)he pleases.
 
 ## Logging in and managing users
 
@@ -26,10 +26,9 @@ To let the bot recognize you as a given BotUser username, you need to login with
 ```
 login username password
 ```
-
 issued in private.
 
-As an example, consider the BotOwner, whose username is owner; if the master password is foobar, the bot owner would login with
+As an example, consider the BotOwner, whose username is `owner`; if the master password is `foobar`, the bot owner would login with
 
 ```
 login owner foobar
@@ -46,7 +45,6 @@ If your BotUser has the login-by-mask feature enabled, and your IRC user mask ma
 ```
 login username
 ```
-
 (without specifying the password), in public or in private.
 
 If your BotUser has the autologin feature enabled, and your IRC user mask matches a netmask known to the BotUser, there is no need to login at all: you will be logged in automatically.
@@ -56,8 +54,7 @@ New BotUsers can be created with the command
 ```
 user create username password
 ```
-
-where username is a new username and password is the password for this new BotUser?. You can omit the password parameter, in which case a random password will be created.
+where `username` is a new username and `password` is the password for this new BotUser. You can omit the password parameter, in which case a random password will be created.
 
 You can rename a BotUser with
 
@@ -82,10 +79,10 @@ queues BotUser username for destruction. You can cancel the destruction with
 user cancel destroy username
 ```
 or confirm it with
-
 ```
 user confirm destroy username
 ```
+
 You can have the bot tell an IRC user the password for a given BotUser with the command
 
 ```
@@ -93,7 +90,7 @@ user tell nick the password for username
 ```
 where nick is the nick of an IRC user and username is the username of the BotUser.
 
-Each BotUser has four properties: login-by-mask, autologin, a list of known netmasks and a list of permissions. You can enable/disable the login-by-mask and autologin with commands such as
+Each BotUser has four properties: `login-by-mask`, `autologin`, a list of known `netmasks` and a list of `permissions`. You can enable/disable the `login-by-mask` and `autologin` with commands such as
 
 ```
 user enable login-by-mask
@@ -105,8 +102,7 @@ The password is changed with
 ```
 user set password newpass
 ```
-
-where newpass is the new password.
+where `newpass` is the new password.
 
 You can add or delete known netmasks with
 
@@ -121,15 +117,13 @@ You can show the current value of all of these properties with
 user show all [for username]
 user show someproperty [for username]
 ```
-
-where someproperty is any of login-by-mask, autologin, netmasks, password. If no username is specified, the one shown is the one you are currently logged in as.
+where `someproperty` is any of login-by-mask, autologin, netmasks, password. If no username is specified, the one shown is the one you are currently logged in as.
 
 All properties can be reset to their default value with
 
 ```
 user reset someproperty
 ```
-
 except the password: resetting the password just creates a new random one.
 
 ## Managing permissions
@@ -138,16 +132,16 @@ except the password: resetting the password just creates a new random one.
 The bot comes with two commands that allow you to assign or take back the permission to run given commands. These are:
 
 ```
-allow someuser to do some sample command [in #somechannel]
+allow someuser to do <some sample command> [in #somechannel]
 ```
 
 and the converse
 
 ```
-deny someuser from doing some sample command [in #somechannel]
+deny someuser from doing <some sample command> [in #somechannel]
 ```
 
-In both commands, someuser is the username of the user you want to give permission to (or take permission from), and some sample command is a sample command like. An optional channel specification can be given. Example usage:
+In both commands, `someuser` is the username of the user you want to give permission to (or take permission from), and `<some sample command>` is a sample command like `imdb The Matrix`. An optional channel specification can be given. Example usage:
 
 ```
 allow someuser to do alias command => expansion
@@ -164,11 +158,11 @@ In this document we will use the notation
 ```
 user -> #chan -> foo::bar::baz::doit
 ```
-to denote a permission chain: it checks for the existence of the key foo::bar::baz::doit in the PermissionSet for channel #chan for BotUser user, and it returns true or false if all elements in the chain exist, and nil otherwise (e.g. if user does not have the key #chan in his permissions Hash, or if there is no foo::bar::baz::doit in the associated PermissionSet.
+to denote a permission chain: it checks for the existence of the key `foo::bar::baz::doit` in the PermissionSet for channel `#chan` for BotUser `user`, and it returns true or false if all elements in the chain exist, and nil otherwise (e.g. if user does not have the key #chan in his permissions Hash, or if there is no `foo::bar::baz::doit` in the associated PermissionSet.
 
 The actual syntax used to set the permissions will be explained later on.
 
-BotUser user issues command doit (with path foo::bar::baz::doit) on channel #chan. His PermissionSet for channel #chan are checked (in order) for the keys:
+BotUser user issues command doit (with path `foo::bar::baz::doit`) on channel #chan. His PermissionSet for channel #chan are checked (in order) for the keys:
 
 1. foo::bar::baz::doit
 2. foo::bar::baz
