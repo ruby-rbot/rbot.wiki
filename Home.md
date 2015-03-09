@@ -43,6 +43,6 @@ Here you'll find technical help for rbot and plugin development:
 
 ## Support
 
+* To report bugs use the [Issue Tracker](https://github.com/ruby-rbot/rbot/issues) at github.
 * IRC: If you want to get in touch with other rbot users or developers join #rbot on chat.freenode.net ([webchat](https://webchat.freenode.net/?channels=rbot)). Please note that `ruby-rbot2` is a running current version of rbot for testing purposes. ;)
 * [User Group](http://groups.google.com/group/rbot): To subscribe sent a mail to `rbot+subscribe@googlegroups.com`, unsubscribe with `rbot+unsubscribe@googlegroups.com`.
-* Report bugs using the [Issue Tracker](https://github.com/ruby-rbot/rbot/issues) at github.
