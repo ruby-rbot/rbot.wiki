@@ -22,12 +22,14 @@ git clone git://github.com/ruby-rbot/rbot.git rbot_new/
 * Backup the profile data directory: `cp -R ~/.rbot ~/.rbot_backup`
 * Migrate the database registry using the new `rbotdb` command:
 
-    % ruby(1.8) ~/rbot_new/bin/rbotdb backup -t bdb -p ~/.rbot
-    [...]
-    Written registry to ./backup_2014-03-06_133203.rbot
-    % ruby(1.9) ~/rbot_new/bin/rbotdb restore -t tc -f ./backup_2014-03-06_133203.rbot
-    [...]
-    Restore successful!
+```
+% ruby(1.8) ~/rbot_new/bin/rbotdb backup -t bdb -p ~/.rbot
+[...]
+Written registry to ./backup_2014-03-06_133203.rbot
+% ruby(1.9) ~/rbot_new/bin/rbotdb restore -t tc -f ./backup_2014-03-06_133203.rbot
+[...]
+Restore successful!
+```
 
 You should run the backup command in the original environment, so if you run your bot in _1.8.7_ with BDB and want to migrate to the latest version, first create a backup file using the `rbotdb` utility within this environment. Then switch to the new environment (with ruby 2.1.1 and tokyocabinet installed for instance) and restore with `rbotdb restore`.
 
