@@ -297,17 +297,19 @@ permissions set <perm>... [where] for <user>
 
 where
 
-* <user> is the BotUser you want to set the permissions for; you can use everyone or all to associate the permission changes to the default user
-* [where] is an optional location, with the sintax on #chan or in private
-* <perm> is a permission in the form +foo::bar::baz to allow foo::bar::baz to allow it or -foo::bar::baz to forbid it; more than a single permission can be specified at the same time, so you can do things such as
+* `<user>` is the BotUser you want to set the permissions for; you can use everyone or all to associate the permission changes to the default user
+* `[where]` is an optional location, with the sintax on #chan or in private
+* `<perm>` is a permission in the form +foo::bar::baz to allow foo::bar::baz to allow it or -foo::bar::baz to forbid it; more than a single permission can be specified at the same time, so you can do things such as
 ```
 permissions set -foo +foo::bar -quuz for guy_debord
 ```
 If you want to reset some permissions to their default, you can use
 
+```
 permissions reset <perm>... [where] for <user>
+```
 
-where [where] and <user> follow the same syntax as above, but the permission(s) <perm> are specified without the initial + or - sign.
+where `[where]` and `<user>` follow the same syntax as above, but the permission(s) `<perm>` are specified without the initial + or - sign.
 
 Resetting the permissions for the DefaultBotUser brings them back to the value suggested by the BotModule authors.
 
