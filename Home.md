@@ -38,6 +38,7 @@ Here you'll find technical help for rbot and plugin development:
 * [[Using GIT|Develop:UsingGit]]
 * [[Guidelines|Develop:Guidelines]]
 * Introduction to [[Plugin Development|Develop:PluginDev]]
+* Detailed documentation of the [[permission system|Permissions]]
 * The Integrated [[Web Service|Develop:WebService]]
 
 ## Support
