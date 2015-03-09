@@ -36,7 +36,6 @@ Here you'll find technical help for rbot and plugin development:
 
 * The [API Documentation](http://ruby-rbot.org/rdoc/)
 * [[Using GIT|Develop:UsingGit]]
-* [[Guidelines|Develop:Guidelines]]
 * Introduction to [[Plugin Development|Develop:PluginDev]]
 * Detailed documentation of the [[permission system|Permissions]]
 * [[Filters|Develop:Filters]] allow to declare data streams and filters to modify them in a modular way.
