@@ -25,6 +25,7 @@ If you are for some reason unable to use git directly you can also [download a s
 
 * The Detailed [[Install Guide|InstallGuide]], helps with getting the bot up and running.
 * The [[Migration Guide|MigrationGuide]], read if you are upgrading from an earlier version.
+* If you have trouble the [[Troubleshooting]] page might already address your problem.
 * [[Using Rbot|UsingRbot]], a general introduction to using Rbot.
 * Help using the [[configuration system|UsingConfig]].
 * [[Documentation|Permissions]] of rbots authentication and permission system.
@@ -44,5 +45,5 @@ Here you'll find technical help for rbot and plugin development:
 ## Support
 
 * To report bugs use the [Issue Tracker](https://github.com/ruby-rbot/rbot/issues) at github.
-* IRC: If you want to get in touch with other rbot users or developers join #rbot on chat.freenode.net ([webchat](https://webchat.freenode.net/?channels=rbot)). You can also talk to `rbot` if you want to try rbot for yourself, its running the latest version of rbot.
+* IRC: If you want to get in touch with other rbot users or developers join #rbot on chat.freenode.net ([webchat](https://webchat.freenode.net/?channels=rbot)). If you want to try it for yourself, there is a running `rbot` instance that runs the latest version (also named `rbot`).
 * [User Group](http://groups.google.com/group/rbot): To subscribe sent a mail to `rbot+subscribe@googlegroups.com`, unsubscribe with `rbot+unsubscribe@googlegroups.com`.
