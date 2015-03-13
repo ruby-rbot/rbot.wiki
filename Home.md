@@ -35,7 +35,7 @@ If you are for some reason unable to use git directly you can also [download a s
 
 Here you'll find technical help for rbot and plugin development:
 
-* The [API Documentation](http://ruby-rbot.org/rdoc/)
+* The [API Documentation](http://ruby-rbot.org/rdoc/framed)
 * [[Using GIT|Develop:UsingGit]]
 * Introduction to [[Plugin Development|Develop:PluginDev]]
 * Detailed documentation of the [[permission system|Permissions]]
