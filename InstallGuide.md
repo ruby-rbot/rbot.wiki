@@ -9,7 +9,7 @@ Rbot and its built-in (but optional) plugins require the following external pack
 Most modern Linux distributions should come equipped with ruby already. Debian ships ruby 1.9.3 since 7.0 (wheezy) to install it on debian:
 
 ```
-sudo apt-get install ruby
+sudo apt-get install ruby ruby-dev
 ```
 
 * [Tokyocabinet](http://fallabs.com/tokyocabinet/), technically there are other key value stores supported as well, but TC is recommended.
