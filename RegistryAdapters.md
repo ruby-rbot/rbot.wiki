@@ -75,7 +75,7 @@ There several solutions for rbot:
 * Automatic: After every restart / rescan the bot will automatically perform this optimization, this can cause problems with very old database files where it can take a long time to optimize. In this case its advised to manually optimize. (This does not work for DBM databases)
 
 * Manual: This is database dependent, for tokyocabinet you can perform this using:
-    find ~/.rbot/registry -iname '*.tdb' | xargs -n1 tcbmgr optimize
+    `find ~/.rbot/registry_tc -iname '*.tdb' | xargs -n1 tcbmgr optimize`
 
 * rbotdb: You can use the rbotdb migration script to first backup the databases, then restore it again. This will have the same effect as optimizing:
 
