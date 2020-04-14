@@ -4,9 +4,9 @@ This guide is concerned with getting the latest rbot version up and running. For
 
 Rbot and its built-in (but optional) plugins require the following external packages and libraries. Note that some of the ruby packages can either be installed using your systems package manager (like apt, zypper, ...) or using rubygems. If you are familiar with ruby software you might also want to use [RVM](https://rvm.io/), gemsets and/or [bundler](http://bundler.io/) (a [Gemfile](https://github.com/ruby-rbot/rbot/blob/master/Gemfile) is included in Rbot) to make the installation of ruby and other dependencies easier.
 
-* [Ruby](https://www.ruby-lang.org), supported are versions _1.9.3_ and up, _1.8.4_ is **not** supported any more.
+* [Ruby](https://www.ruby-lang.org), supported are versions _2.5_ and up, see this ruby [Table of versions](https://en.wikipedia.org/wiki/Ruby_(programming_language)#Table_of_versions).
 
-Most modern Linux distributions should come equipped with ruby already. Debian ships ruby 1.9.3 since 7.0 (wheezy) to install it on debian:
+Most modern Linux distributions should come equipped with ruby already. Debian ships ruby 2.5.1 since 10.3 (buster) to install it on debian:
 
 ```
 sudo apt-get install ruby ruby-dev
