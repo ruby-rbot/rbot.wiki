@@ -95,3 +95,15 @@ This option lets you pass a bunch of words as a single parameter:
 ```ruby
 plugin.map 'remember *phrase'
 ```
+
+# Plugin Internals
+
+Plugins are classes derived from `Plugin` or `CoreBotModule` which themselves derive from BotModule.
+
+Plugins are registered in a global, singleton registry, the PluginManagerClass, which holds the `@botmodules` hash. This hash has as its keys either `:CoreBotModule` or `:Plugin` and as values a list of plugin instances. The plugin manager class also holds a reference to the main Bot class instance, which is set from the outside using `bot_associate`. This makes it possible to set a mock bot class during testing even though the plugin manager itself is a static instance.
+
+Plugin constructors must call its parent constructor, the BotModule constructor registers the plugin in the global registry.
+
+Plugins are loaded by the registry method `#load_botmodule_file` via its filename. This creates a new anonymous `Module` and uses `#module_eval` to evaluate the plugin source code, which in turn will have to create the instance of the plugin.
+
+Going forward, to remove the singleton of the plugin manager we need to find a way to load plugins differently without having to rely on the BotModule constructor. One way might be to inspect the anonymous Module after evaluating and find all the BotModule instances.
