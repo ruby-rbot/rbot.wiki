@@ -55,7 +55,7 @@ class SimplePlugin < Plugin
     if params[:name]
       m.reply "The name I'm supposed to say is: #{params[:name]}"
     else
-      m.reply "I NEED A NAME TO SAY, IDJIOT!!"
+      m.reply "No name given!"
     end
   end
 end
@@ -94,6 +94,14 @@ This option lets you pass a bunch of words as a single parameter:
 
 ```ruby
 plugin.map 'remember *phrase'
+```
+
+This will be passed as a list of words, so you'll need to concatenate them to get to the phrase:
+
+```ruby
+def remember(m, params)
+  phrase = params[:phrase].join ' '
+end
 ```
 
 # Plugin Internals
