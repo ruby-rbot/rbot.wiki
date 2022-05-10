@@ -45,7 +45,7 @@ Right now there is no current release of rbot so the best way to get it is throu
 The current development version is pretty stable, solves lots of issues which are present in the last releases 0.9.15 and 0.9.10, also providing lots of new exciting features. Download a copy of the repository with
 
 ```sh
-git clone git://github.com/ruby-rbot/rbot.git
+git clone https://github.com/ruby-rbot/rbot.git
 ```
 
 To update your copy at a later date run
